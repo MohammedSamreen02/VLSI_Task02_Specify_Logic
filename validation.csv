@@ -1,0 +1,4 @@
+test_id,reset,enable,input_a,input_b,expected,observed,pass_fail,evidence
+T01,0,1,1,1,1,1,PASS,waveform.png
+T02,0,0,1,1,0,0,PASS,waveform.png
+T03,1,1,1,1,0,0,PASS,waveform.png

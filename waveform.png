@@ -1,0 +1,25 @@
+[*]
+[*] GTKWave Analyzer v3.3.100 (w)1999-2019 BSI
+[*] Mon Dec 21 15:09:42 2026
+[*]
+[dumpfile] "C:\VLSI_Task02_Specify_Logic\dump.vcd"
+[dumpfile_mtime] "Mon Dec 21 15:03:50 2026"
+[dumpfile_size] 684
+[savefile] "C:\VLSI_Task02_Specify_Logic\waveform.png.gtkw"
+[timestart] 0
+[size] 1536 793
+[pos] -191 -186
+*0.000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_digital_controller.
+[sst_width] 197
+[signals_width] 86
+[sst_expanded] 1
+[sst_vpaned_height] 221
+@28
+tb_digital_controller.uut.enable
+tb_digital_controller.uut.input_a
+tb_digital_controller.uut.input_b
+tb_digital_controller.uut.out
+tb_digital_controller.uut.reset
+[pattern_trace] 1
+[pattern_trace] 0

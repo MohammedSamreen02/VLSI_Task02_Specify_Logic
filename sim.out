@@ -1,0 +1,97 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1539-g2693dd32b)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision - 12;
+:vpi_module "C:\iverilog\lib\ivl\system.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\va_math.vpi";
+S_000001ac084250a0 .scope module, "tb_digital_controller" "tb_digital_controller" 2 3;
+ .timescale -9 -12;
+v000001ac083dbbd0_0 .var "enable", 0 0;
+v000001ac083dbc70_0 .var "input_a", 0 0;
+v000001ac083dbd10_0 .var "input_b", 0 0;
+v000001ac083dbdb0_0 .net "out", 0 0, L_000001ac08423460;  1 drivers
+v000001ac083dbe50_0 .var "reset", 0 0;
+S_000001ac08425230 .scope module, "uut" "digital_controller" 2 15, 3 1 0, S_000001ac084250a0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "reset";
+    .port_info 1 /INPUT 1 "enable";
+    .port_info 2 /INPUT 1 "input_a";
+    .port_info 3 /INPUT 1 "input_b";
+    .port_info 4 /OUTPUT 1 "out";
+L_000001ac083d9a20 .functor NOT 1, v000001ac083dbe50_0, C4<0>, C4<0>, C4<0>;
+L_000001ac083d6af0 .functor AND 1, L_000001ac083d9a20, v000001ac083dbbd0_0, C4<1>, C4<1>;
+L_000001ac084235b0 .functor AND 1, L_000001ac083d6af0, v000001ac083dbc70_0, C4<1>, C4<1>;
+L_000001ac08423460 .functor AND 1, L_000001ac084235b0, v000001ac083dbd10_0, C4<1>, C4<1>;
+v000001ac083d68d0_0 .net *"_ivl_0", 0 0, L_000001ac083d9a20;  1 drivers
+v000001ac083d6430_0 .net *"_ivl_2", 0 0, L_000001ac083d6af0;  1 drivers
+v000001ac083d9980_0 .net *"_ivl_4", 0 0, L_000001ac084235b0;  1 drivers
+v000001ac084253c0_0 .net "enable", 0 0, v000001ac083dbbd0_0;  1 drivers
+v000001ac08425460_0 .net "input_a", 0 0, v000001ac083dbc70_0;  1 drivers
+v000001ac083db9f0_0 .net "input_b", 0 0, v000001ac083dbd10_0;  1 drivers
+v000001ac083dba90_0 .net "out", 0 0, L_000001ac08423460;  alias, 1 drivers
+v000001ac083dbb30_0 .net "reset", 0 0, v000001ac083dbe50_0;  1 drivers
+    .scope S_000001ac084250a0;
+T_0 ;
+    %vpi_call 2 25 "$dumpfile", "dump.vcd" {0 0 0};
+    %vpi_call 2 26 "$dumpvars", 32'sb00000000000000000000000000000000, S_000001ac084250a0 {0 0 0};
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v000001ac083dbe50_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v000001ac083dbbd0_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v000001ac083dbc70_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v000001ac083dbd10_0, 0, 1;
+    %delay 10000, 0;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v000001ac083dbe50_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v000001ac083dbbd0_0, 0, 1;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v000001ac083dbc70_0, 0, 1;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v000001ac083dbd10_0, 0, 1;
+    %delay 10000, 0;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v000001ac083dbbd0_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v000001ac083dbc70_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v000001ac083dbd10_0, 0, 1;
+    %delay 10000, 0;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v000001ac083dbbd0_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v000001ac083dbc70_0, 0, 1;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v000001ac083dbd10_0, 0, 1;
+    %delay 10000, 0;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v000001ac083dbbd0_0, 0, 1;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v000001ac083dbc70_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v000001ac083dbd10_0, 0, 1;
+    %delay 10000, 0;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v000001ac083dbbd0_0, 0, 1;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v000001ac083dbc70_0, 0, 1;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v000001ac083dbd10_0, 0, 1;
+    %delay 10000, 0;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v000001ac083dbe50_0, 0, 1;
+    %delay 10000, 0;
+    %vpi_call 2 46 "$finish" {0 0 0};
+    %end;
+    .thread T_0;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "tb_digital_controller.v";
+    "digital_controller.v";
